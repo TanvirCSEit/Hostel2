@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Hostel Monitor",
+  "description": "Secure hostel monitoring portal and Flutter REST API backend for residence room status, occupancy tracking, and official notices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
